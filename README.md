@@ -1,4 +1,4 @@
-# Видео→MP3, сжать, обрезать, убрать звук, кружок, гифка, субтитры — @AIMusicCatalogBot
+# Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры — @AIMusicCatalogBot
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@AIMusicCatalogBot-2CA5E0?logo=telegram)](https://t.me/AIMusicCatalogBot?start=s_gh)
 
