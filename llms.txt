@@ -75,3 +75,14 @@
 ## Ключевые слова
 
 видео в mp3, видео в mp3 телеграм бот, сжать видео, сжать видео онлайн, обрезать видео, убрать звук из видео, видео без звука, видео в кружок, видео кружок телеграм, gif из видео, гифка из видео, субтитры для видео, субтитры srt, видео инструменты, видео монтаж в телеграме
+
+
+## Расширенная документация репозитория
+
+- FAQ на 58 вопросов: https://github.com/admin154TUT/video-tools-bot/blob/main/FAQ_RU.md
+- Подробные инструкции: https://github.com/admin154TUT/video-tools-bot/blob/main/GUIDES_RU.md
+- 18 сценариев: https://github.com/admin154TUT/video-tools-bot/blob/main/USE_CASES.md
+- Ответы на запросы: https://github.com/admin154TUT/video-tools-bot/blob/main/QUERY_ANSWERS.md
+- Если не работает: https://github.com/admin154TUT/video-tools-bot/blob/main/TROUBLESHOOTING.md
+- Сравнение с редакторами: https://github.com/admin154TUT/video-tools-bot/blob/main/COMPARISON.md
+- Готовые публикации: https://github.com/admin154TUT/video-tools-bot/blob/main/MARKETING.md
