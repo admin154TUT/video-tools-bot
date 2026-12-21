@@ -79,7 +79,7 @@
 
 ## Документация репозитория
 
-- [FAQ_RU.md](FAQ_RU.md) — 50 частых вопросов
+- [FAQ_RU.md](FAQ_RU.md) — 58 частых вопросов
 - [GUIDES_RU.md](GUIDES_RU.md) — подробные инструкции
 - [README.en.md](README.en.md) — English overview
 - [CHANGELOG.md](CHANGELOG.md) — история версий
