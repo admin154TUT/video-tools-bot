@@ -1,5 +1,7 @@
 # Обрезать видео, сжать, убрать звук, сделать кружок, гифка — @AIMusicCatalogBot
 
+![Видео-инструменты @AIMusicCatalogBot](assets/cover.svg)
+
 [![Telegram bot](https://img.shields.io/badge/Telegram-@AIMusicCatalogBot-2CA5E0?logo=telegram)](https://t.me/AIMusicCatalogBot?start=s_gh)
 
 **@AIMusicCatalogBot** — бесплатный набор видео-инструментов в Telegram. Пришли видео файлом или публичную ссылку, выбери действие кнопкой — получишь готовый файл в чате.
