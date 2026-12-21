@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="0.58" stop-color="#12324f"/><stop offset="1" stop-color="#2a1749"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
+<rect width="1200" height="630" rx="28" fill="url(#g)"/>
+<circle cx="1050" cy="90" r="210" fill="#38bdf8" opacity="0.14"/><circle cx="70" cy="620" r="260" fill="#a855f7" opacity="0.16"/>
+<rect x="64" y="48" width="330" height="54" rx="27" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+<text x="88" y="84" fill="#7dd3fc" font-family="Arial, sans-serif" font-size="27" font-weight="700">Telegram · бесплатно</text>
+<text x="64" y="191" fill="#ffffff" font-family="Arial, sans-serif" font-size="68" font-weight="800">Видео-инструменты</text>
+<text x="64" y="272" fill="#e2e8f0" font-family="Arial, sans-serif" font-size="46" font-weight="700">в одном Telegram-боте</text>
+<text x="64" y="366" fill="#94a3b8" font-family="Arial, sans-serif" font-size="31">обрезать · сжать · убрать звук · кружок · GIF · MP3</text>
+<g font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#0b1220">
+<rect x="64" y="414" width="182" height="62" rx="31" fill="#7dd3fc"/><text x="101" y="455">✂️ Обрезать</text>
+<rect x="262" y="414" width="160" height="62" rx="31" fill="#f0abfc"/><text x="297" y="455">🗜 Сжать</text>
+<rect x="438" y="414" width="205" height="62" rx="31" fill="#fde68a"/><text x="470" y="455">🔇 Без звука</text>
+<rect x="659" y="414" width="185" height="62" rx="31" fill="#86efac"/><text x="690" y="455">⚪ Кружок</text>
+<rect x="860" y="414" width="273" height="62" rx="31" fill="#c4b5fd"/><text x="897" y="455">🎞 GIF из видео</text>
+</g>
+<rect x="64" y="516" width="620" height="7" rx="3.5" fill="url(#a)"/>
+<text x="64" y="584" fill="#f8fafc" font-family="Arial, sans-serif" font-size="40" font-weight="800">@AIMusicCatalogBot</text>
+<text x="1120" y="584" text-anchor="end" fill="#94a3b8" font-family="Arial, sans-serif" font-size="26">до 1,9 ГБ · без регистрации</text>
+</svg>
