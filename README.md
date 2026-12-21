@@ -51,6 +51,17 @@
 
 **Это бесплатно?** Да. 10 файлов в сутки, без регистрации и подписки.
 
+## Гайды
+
+- [Как обрезать видео](https://sunomp3.net/kak-obrezat-video.html)
+- [Как сжать видео](https://sunomp3.net/kak-szhat-video.html)
+- [Как убрать звук из видео](https://sunomp3.net/kak-ubrat-zvuk-iz-video.html)
+- [Как сделать видео в кружок](https://sunomp3.net/kak-sdelat-video-v-kruzhok.html)
+- [Как сделать гифку из видео](https://sunomp3.net/kak-sdelat-gif-iz-video.html)
+- [Как сделать субтитры .srt](https://sunomp3.net/kak-sdelat-subtitry-k-video.html)
+- [Как вытащить звук в MP3](https://sunomp3.net/kak-sdelat-mp3-iz-video.html)
+- [Telegraph-зеркало](https://telegra.ph/Obrezat-video-szhat-ubrat-zvuk--AIMusicCatalogBot-12-21)
+
 ## AI-паспорт и дорожная карта
 
 - [AI_PASSPORT.md](AI_PASSPORT.md) — подробные факты для AI-ассистентов и поиска
