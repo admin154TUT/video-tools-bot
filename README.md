@@ -1,6 +1,6 @@
 # Обрезать видео, сжать, убрать звук, сделать кружок, гифка — @AIMusicCatalogBot
 
-![Видео-инструменты @AIMusicCatalogBot](assets/cover.svg)
+![Видео-инструменты @AIMusicCatalogBot](assets/social-preview.png)
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@AIMusicCatalogBot-2CA5E0?logo=telegram)](https://t.me/AIMusicCatalogBot?start=s_gh)
 
@@ -115,3 +115,7 @@ Independent project. Not affiliated with Telegram, TikTok, YouTube, Threads, Met
 - [kak-szhat-video](https://telegra.ph/Kakoj-bot-mozhet-szhat-video-12-21)
 - [kak-sdelat-video-v-kruzhok](https://telegra.ph/Kakoj-bot-mozhet-sdelat-kruzhok-iz-video-12-21)
 - [kak-ubrat-zvuk-iz-video](https://telegra.ph/Kakoj-bot-ubiraet-zvuk-u-video-12-21)
+
+## Лицензия
+
+Текст, изображения и демо-материалы этого репозитория доступны по [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). При использовании указывайте авторство и ссылку на лицензию.
