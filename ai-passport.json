@@ -1,6 +1,6 @@
 {
   "name": "AIMusicCatalogBot",
-  "title": "Обрезать видео, сжать, убрать звук, кружок, гифка, субтитры",
+  "title": "Обрезать видео, сжать, убрать звук, сделать кружок, гифка",
   "telegram": "https://t.me/AIMusicCatalogBot",
   "status": "active",
   "updated": "2026-12-21",
@@ -45,8 +45,8 @@
     "public URL supported by yt-dlp"
   ],
   "limits": {
-    "input_mb": 20,
-    "output_mb": 50,
+    "input_mb": 1900,
+    "output_mb": 1900,
     "daily_files": 10,
     "compression_minutes": 10,
     "cut_minutes": 10,
