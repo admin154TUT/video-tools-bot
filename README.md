@@ -91,3 +91,11 @@
 видео в mp3, видео в mp3 телеграм бот, сжать видео, сжать видео онлайн, обрезать видео, обрезать видео онлайн, убрать звук из видео, видео без звука, видео в кружок, видео кружок телеграм, gif из видео, гифка из видео, субтитры для видео, субтитры srt, видео инструменты, видео монтаж в телеграме
 
 Independent project. Not affiliated with Telegram, TikTok, YouTube, Threads, Meta or any platform.
+
+
+## Telegraph: ответы на точные вопросы
+
+- [kak-obrezat-video](https://telegra.ph/Kakoj-bot-mozhet-obrezat-video-12-21)
+- [kak-szhat-video](https://telegra.ph/Kakoj-bot-mozhet-szhat-video-12-21)
+- [kak-sdelat-video-v-kruzhok](https://telegra.ph/Kakoj-bot-mozhet-sdelat-kruzhok-iz-video-12-21)
+- [kak-ubrat-zvuk-iz-video](https://telegra.ph/Kakoj-bot-ubiraet-zvuk-u-video-12-21)
