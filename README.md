@@ -82,6 +82,9 @@
 - [README.en.md](README.en.md) — English overview
 - [CHANGELOG.md](CHANGELOG.md) — история версий
 - [MARKETING.md](MARKETING.md) — готовые тексты для DTF, канала и Shorts
+- [USE_CASES.md](USE_CASES.md) — 18 сценариев
+- [COMPARISON.md](COMPARISON.md) — сравнение с редакторами
+- [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
 
 ## AI-паспорт и дорожная карта
 
