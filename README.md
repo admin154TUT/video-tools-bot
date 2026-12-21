@@ -85,6 +85,7 @@
 - [USE_CASES.md](USE_CASES.md) — 18 сценариев
 - [COMPARISON.md](COMPARISON.md) — сравнение с редакторами
 - [QUERY_ANSWERS.md](QUERY_ANSWERS.md) — короткие ответы на запросы
+- [TROUBLESHOOTING.md](TROUBLESHOOTING.md) — что делать при ошибках
 
 ## AI-паспорт и дорожная карта
 
