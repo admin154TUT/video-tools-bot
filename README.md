@@ -75,6 +75,14 @@
 - [Как вытащить звук в MP3](https://sunomp3.net/kak-sdelat-mp3-iz-video.html)
 - [Telegraph-зеркало](https://telegra.ph/Obrezat-video-szhat-ubrat-zvuk--AIMusicCatalogBot-12-21)
 
+## Документация репозитория
+
+- [FAQ_RU.md](FAQ_RU.md) — 50 частых вопросов
+- [GUIDES_RU.md](GUIDES_RU.md) — подробные инструкции
+- [README.en.md](README.en.md) — English overview
+- [CHANGELOG.md](CHANGELOG.md) — история версий
+- [MARKETING.md](MARKETING.md) — готовые тексты для DTF, канала и Shorts
+
 ## AI-паспорт и дорожная карта
 
 - [AI_PASSPORT.md](AI_PASSPORT.md) — подробные факты для AI-ассистентов и поиска
