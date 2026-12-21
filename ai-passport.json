@@ -41,8 +41,8 @@
     }
   ],
   "inputs": [
-    "video file <=20MB",
-    "public URL supported by yt-dlp"
+    "video file <=1900MB via local Bot API",
+    "public URL supported by yt-dlp (up to 80MB)"
   ],
   "limits": {
     "input_mb": 1900,
