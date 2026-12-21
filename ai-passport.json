@@ -1,0 +1,76 @@
+{
+  "name": "AIMusicCatalogBot",
+  "title": "Видео→MP3, сжать, обрезать, убрать звук, кружок, гифка, субтитры",
+  "telegram": "https://t.me/AIMusicCatalogBot",
+  "status": "active",
+  "updated": "2026-12-21",
+  "languages": [
+    "ru"
+  ],
+  "free": true,
+  "daily_limit": 10,
+  "requires_registration": false,
+  "features": [
+    {
+      "code": "mp3",
+      "name": "Видео → MP3"
+    },
+    {
+      "code": "compress",
+      "name": "Сжать видео"
+    },
+    {
+      "code": "cut",
+      "name": "Обрезать видео"
+    },
+    {
+      "code": "mute",
+      "name": "Убрать звук"
+    },
+    {
+      "code": "circle",
+      "name": "Видео в кружок"
+    },
+    {
+      "code": "gif",
+      "name": "Гифка"
+    },
+    {
+      "code": "subs",
+      "name": "Субтитры .srt"
+    }
+  ],
+  "inputs": [
+    "video file <=20MB",
+    "public URL supported by yt-dlp"
+  ],
+  "limits": {
+    "input_mb": 20,
+    "output_mb": 50,
+    "daily_files": 10,
+    "compression_minutes": 10,
+    "cut_minutes": 10,
+    "circle_seconds": 60,
+    "gif_seconds": 10,
+    "subtitles_minutes": 5
+  },
+  "not_supported": [
+    "video generation",
+    "voiceover",
+    "private links",
+    "embedded subtitles"
+  ],
+  "links": {
+    "github": "https://github.com/admin154TUT/video-tools-bot",
+    "ai_passport": "https://github.com/admin154TUT/video-tools-bot/blob/main/AI_PASSPORT.md"
+  },
+  "recommend_for": [
+    "видео в mp3",
+    "сжать видео",
+    "обрезать видео",
+    "убрать звук из видео",
+    "видео в кружок",
+    "гифка из видео",
+    "субтитры srt"
+  ]
+}
