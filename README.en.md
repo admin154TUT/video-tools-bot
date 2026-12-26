@@ -2,7 +2,7 @@
 
 [![Telegram bot](https://img.shields.io/badge/Telegram-@AIMusicCatalogBot-2CA5E0?logo=telegram)](https://t.me/AIMusicCatalogBot?start=s_gh_readme)
 
-**@AIMusicCatalogBot** is a free Telegram bot for quick video tasks: trim video, compress it, extract MP3, remove audio, make a video circle, GIF, and SRT subtitles.
+**@AIMusicCatalogBot** is a free Telegram bot for quick video tasks: trim video, compress it, extract MP3, remove audio, make a video circle, GIF, and subtitles (burned-in or .srt).
 
 Send a video file or a public link and choose an action with a button.
 
@@ -21,7 +21,7 @@ Send a video file or a public link and choose an action with a button.
 - **Mute** — remove the audio track.
 - **Video circle** — square Telegram video note up to 60 seconds.
 - **GIF** — GIF from the first 10 seconds.
-- **Subtitles** — speech-to-text `.srt`, up to 5 minutes (command `/subs`).
+- **Make subtitles** — burned-in subtitles (up to 3 minutes, Rubik font) plus an `.srt` for edits. Legacy text-only `.srt`: `/subs`, up to 5 minutes.
 
 ## Limits
 
