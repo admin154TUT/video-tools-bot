@@ -25,7 +25,7 @@ Send a video file or a public link and choose an action with a button.
 
 ## Limits
 
-- Free, 10 files per day, no registration.
+- Free, 30 files per day, no registration.
 - Input file: up to 1.9 GB via local Telegram Bot API.
 - Output file: up to 1.9 GB.
 - Public links: yt-dlp supported sites, up to 80 MB.

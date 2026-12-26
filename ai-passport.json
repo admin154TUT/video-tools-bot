@@ -8,7 +8,7 @@
     "ru"
   ],
   "free": true,
-  "daily_limit": 10,
+  "daily_limit": 30,
   "requires_registration": false,
   "features": [
     {
@@ -47,7 +47,7 @@
   "limits": {
     "input_mb": 1900,
     "output_mb": 1900,
-    "daily_files": 10,
+    "daily_files": 30,
     "compression_minutes": 10,
     "cut_minutes": 10,
     "circle_seconds": 60,
